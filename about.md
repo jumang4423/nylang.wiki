@@ -1,1 +1,0 @@
-welcome to nylang wiki
