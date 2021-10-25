@@ -1,0 +1,15 @@
+- __rand__.nyl
+
+for make a random numbers
+
+> __rand__random_num ( number ) -> number
+
+input digits len then returns really random number
+
+- __math__.nyl
+
+useful math tool
+
+> __math__calc ( string, number, number ) -> number
+
+generic calculation
