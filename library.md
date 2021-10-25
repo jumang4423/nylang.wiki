@@ -1,3 +1,7 @@
+all libs below are basically importable like this: 
+``` 🐽🐽🐽 ( ".nylang/lib/__math__.nyl" ) ; ```
+
+
 - __rand__.nyl
 
 for make a random numbers
