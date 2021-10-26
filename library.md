@@ -17,3 +17,7 @@ useful math tool
 > __math__calc ( string, number, number ) -> number
 
 generic calculation
+
+> __math__pow ( number, number ) -> number
+
+pow calc
