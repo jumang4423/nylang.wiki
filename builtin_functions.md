@@ -6,8 +6,16 @@
 
 of course, u can colorize like this
 
+> text color
+
 ```
-🎤🎶 ( "hoge" , 0, 255, 0 ) ; // prints "hoge" with green colow
+🎤🎶 ( "hoge" , 0, 255, 0, 👍 ) ; // prints "hoge" with green color
+```
+
+> background color
+
+```
+🎤🎶 ( "hoge" , 0, 255, 0, 👎 ) ; // prints "hoge" with green color
 ```
 
 # 👀 ( type T ) to get input: T
