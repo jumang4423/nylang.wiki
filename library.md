@@ -6,9 +6,14 @@ all libs below are basically importable like this:
 
 for make a random numbers
 
-> __rand__random_num ( number ) -> number
+> __rand__random_number ( ) -> number
 
-    input digits len then returns really random number
+    return random number between 0 - 9
+
+> __rand__random_num_zero_to_digit ( number ) -> number
+
+    return random number between 0 - given number of digits
+    ( if input is 5, range should be 0 - 50000 )
 
 # __math__.nyl
 
