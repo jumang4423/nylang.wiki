@@ -1,12 +1,12 @@
-- 🎤(🎶) to print out: Void
+# 🎤(🎶) to print out: Void
 
 ```
 🎤🎶 ( "hoge" ) ; // prints hoge\n
 ```
 
-- 👀 ( type T ) to get input: T
+# 👀 ( type T ) to get input: T
 
-T can be ```"string", "number" and "boolean"```
+> T can be ```"string", "number" and "boolean"```
 
 ```
 🍙 _input = 👀 ( "number" ) ;
@@ -15,16 +15,16 @@ T can be ```"string", "number" and "boolean"```
 
 ```
 
-- 😪 to sleep: Void
+# 😪 to sleep: Void
 
 ```
 😪 ( 500 ) ; // wait 0.5s 
 ```
 
-- 🌹 to return random emojis: String(Emojis)
+# 🌹 to return random emojis: String(Emojis)
 
 ```
 🌹 ( 5 ) ; // random 5 emojis
 ```
 
-there is 10 emojis available, which means that somehow we can generates random numbers using this function.
+> there is 10 emojis available, which means that somehow we can generates random numbers using this function.
