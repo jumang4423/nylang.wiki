@@ -10,10 +10,10 @@ for make a random numbers
 
     return random number between 0 - 9
 
-> __rand__random_num_zero_to_digit ( number ) -> number
+> __rand__random_num_zero_to_specified_number ( number ) -> number
 
-    return random number between 0 - given number of digits
-    ( if input is 5, range should be 0 - 50000 )
+    return random number between 0 - given number
+    ( if input is 255, range should be 0 - 255 )
 
 # __math__.nyl
 
