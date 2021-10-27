@@ -1,7 +1,13 @@
 # 🎤(🎶) to print out: Void
 
 ```
-🎤🎶 ( "hoge" ) ; // prints hoge\n
+🎤🎶 ( "hoge" ) ; // prints "hoge\n"
+```
+
+of course, u can colorize like this
+
+```
+🎤🎶 ( "hoge" , 0, 255, 0 ) ; // prints "hoge" with green colow
 ```
 
 # 👀 ( type T ) to get input: T
