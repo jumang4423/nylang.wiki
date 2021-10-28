@@ -49,3 +49,17 @@ of course, u can colorize like this
 🍙 test_string = "unchi" ;
 📏 ( test_string ) ; // 5
 ```
+
+# 🥌 to push
+
+> array
+```
+🍙 str = [ 1, 2, 3 ] ;
+🎤🎶 ( 🥌 ( str, 5 ) ) ; // [ 1, 2, 3, 5 ]
+```
+
+> string
+```
+🍙 str = "123" ;
+🎤🎶 ( 🥌 ( str, "456" ) ) ; // 123456
+```
