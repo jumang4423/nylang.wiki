@@ -9,6 +9,10 @@ for operating array object
 
     do ```array [ index ] = value ;```
 
+> __array__sum ( array: array ) -> number
+
+    return sum number of array
+
 > __array__forEach ( array: array, closure: closure obj ) -> void
 
     closure gets two value, ```value and index of the array```
@@ -52,10 +56,6 @@ useful math tool
 > __math__pow ( base: number, expo: number ) -> number
 
     pow calc
-
-> __math__sum ( array: array ) -> number
-
-    return sum number of array
 
 > __math__max ( left: number, right: number ) -> number
 
