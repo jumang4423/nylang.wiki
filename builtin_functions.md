@@ -63,3 +63,10 @@ of course, u can colorize like this
 🍙 str = "123" ;
 🎤🎶 ( 🥌 ( str, "456" ) ) ; // 123456
 ```
+
+# 🌛 to rest
+
+```
+🍙 arr = [ 1, 2, 3 ] ;
+🍙 arr = 🌛 ( arr ) ; // [ 2, 3 ] 
+```
