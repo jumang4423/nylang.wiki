@@ -42,3 +42,10 @@ of course, u can colorize like this
 ```
 
 > there is 10 emojis available, which means that somehow we can generates random numbers using this function.
+
+# 📏 to get len of string or array object
+
+```
+🍙 test_string = "unchi" ;
+📏 ( test_string ) ; // 5
+```
