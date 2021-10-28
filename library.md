@@ -52,3 +52,11 @@ useful math tool
 > __math__sum ( array: array ) -> number
 
     return sum number of array
+
+> __math__max ( left: number, right: number ) -> number
+
+    return larger number
+
+> __math__min ( left: number, right: number ) -> number
+
+    return smaller number
