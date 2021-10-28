@@ -9,20 +9,24 @@ for operating array object
 
     do ```array [ index ] = value ;```
 
-> __array__forEach ( array: array, closure: closure ) -> void
+> __array__forEach ( array: array, closure: closure obj ) -> void
+
+    closure gets two value, ```value and index of the array```
 
     forEach function like this:
 
     ```
     🍙 arr = [ 1, 2, 3 ] ;
     
-    🍙 closure = 🏨 ( x ) { 
+    🍙 closure = 🏨 ( x, i ) { 
         🎤 ( x ) ;   
     } ;
     
     __array__forEach ( arr, closure ) ; // prints 123
     ```
+> __array__sort ( array: array<number> ) -> array
 
+    simply sort array, ***supa dupa*** slow as hell
 
 # __rand__.nyl
 
