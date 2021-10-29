@@ -28,6 +28,11 @@ for operating array object
     
     __array__forEach ( arr, closure ) ; // prints 123
     ```
+
+> __array__map ( array: array, closure: closure obj ) -> array
+
+    return mapped array
+
 > __array__sort ( array: array<number> ) -> array
 
     simply sort array, ***supa dupa*** slow as hell
