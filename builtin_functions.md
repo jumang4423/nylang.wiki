@@ -17,6 +17,7 @@ of course, u can colorize like this
 ```
 🎤🎶 ( "hoge" , 0, 255, 0, 👎 ) ; // prints "hoge" with green color
 ```
+# 🥚 ( ) to clear the terminal
 
 # 👀 ( type T ) to get input: T
 
