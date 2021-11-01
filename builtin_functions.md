@@ -30,6 +30,13 @@ of course, u can colorize like this
 
 ```
 
+# 🦀 to type is equal or not
+
+```
+🎤🎶 ( 🦀 ( str, str ) ) ; // true
+🎤🎶 ( 🦀 ( str, bool ) ) ; // false
+```
+
 # 😪 to sleep: Void
 
 ```
