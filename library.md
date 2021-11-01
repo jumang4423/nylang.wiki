@@ -33,6 +33,10 @@ for operating array object
 
     return mapped array
 
+> __array__map__allc_array ( arr: array, size: number, value: number ): array
+
+    make empty 2 dimentional array: arr
+
 > __array__sort ( array: array<number> ) -> array
 
     simply sort array, ***supa dupa*** slow as hell
