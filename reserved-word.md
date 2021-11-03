@@ -25,6 +25,13 @@ this also returns something
 🍙 a = 🐶 ( 👍 == 👍 ) { 💨 "ass" } ; 
 ```
 
+## 👽 to get type
+
+```
+🎤🎶 ( 👽 "test" ) ; // string
+🎤🎶 ( 👽 "test" == 👽 "test" ) ; // true
+```
+
 ## 🌸 to loop: Void
 
 usage 1: with a loop number
