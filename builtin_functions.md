@@ -30,13 +30,6 @@ of course, u can colorize like this
 
 ```
 
-# 👽 to get type
-
-```
-🎤🎶 ( 👽 "test" ) ; // string
-🎤🎶 ( 👽 "test" == 👽 "test" ) ; // true
-```
-
 # 😪 to sleep: Void
 
 ```
