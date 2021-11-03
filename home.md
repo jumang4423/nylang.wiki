@@ -1,6 +1,6 @@
 welcome to nylang wiki!
 
-you can understand how nylang works by reading this wiki
+you can understand how to use nylang properly by reading this wiki
 
 # basic knowledge
 
