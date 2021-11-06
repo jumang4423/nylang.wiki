@@ -66,7 +66,7 @@ useful math tool
 
     pow calc
 
-> __math__log ( base: number, value: number ) -> number
+> __math__log ( base: number, car: number ) -> number
 
     log calc
 
