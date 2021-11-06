@@ -66,6 +66,10 @@ useful math tool
 
     pow calc
 
+> __math__log ( base: number, value: number ) -> number
+
+    log calc
+
 > __math__max ( left: number, right: number ) -> number
 
     return larger number
